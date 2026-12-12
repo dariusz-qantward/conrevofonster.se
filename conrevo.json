@@ -6,170 +6,257 @@
   "katalog": [
     {
       "namn": "Om oss: fönster och dörrar på mått",
-      "url": "https://conrevofonster.se/om-oss/"
+      "url": "https://conrevofonster.se/om-oss/",
+      "kategori": "Företag",
+      "innehåll": "Kontor i Solna, rådgivning och leveransområde"
     },
     {
       "namn": "Fönster och dörrar",
-      "url": "https://conrevofonster.se/produkter/"
+      "url": "https://conrevofonster.se/produkter/",
+      "kategori": "Sortiment",
+      "innehåll": "Välj produkt efter rum och användning"
     },
     {
       "namn": "Fönster- och dörrsystem i aluminium och PVC",
-      "url": "https://conrevofonster.se/fonster-dorrsystem/"
+      "url": "https://conrevofonster.se/fonster-dorrsystem/",
+      "kategori": "Profilsystem",
+      "innehåll": "Jämför aluminium och PVC samt Uw, Ug och Uf"
     },
     {
       "namn": "Skjutdörrar i aluminium och PVC",
-      "url": "https://conrevofonster.se/skjutdorrar/"
+      "url": "https://conrevofonster.se/skjutdorrar/",
+      "kategori": "Skjutdörrar",
+      "innehåll": "Skjutpartier för bostad och uterum, HS/HST och PSK"
     },
     {
       "namn": "Vikdörrar i aluminium",
-      "url": "https://conrevofonster.se/vikdorrar/"
+      "url": "https://conrevofonster.se/vikdorrar/",
+      "kategori": "Vikdörrar",
+      "innehåll": "Öppna en stor del av väggen mot uteplatsen"
     },
     {
       "namn": "Branddörrar och brandfönster som passar projektets krav",
-      "url": "https://conrevofonster.se/branddorrar/"
+      "url": "https://conrevofonster.se/branddorrar/",
+      "kategori": "Brandskydd",
+      "innehåll": "Brandklass för dörrar och fönster, dokumentation och offert"
     },
     {
       "namn": "Innerdörrar med dold karm",
-      "url": "https://conrevofonster.se/dolda-dorrkarmar/"
+      "url": "https://conrevofonster.se/dolda-dorrkarmar/",
+      "kategori": "Innerdörrar",
+      "innehåll": "Välj höjd, yta och öppningsriktning rum för rum"
     },
     {
       "namn": "Pivotdörrar",
-      "url": "https://conrevofonster.se/pivotdorrar/"
+      "url": "https://conrevofonster.se/pivotdorrar/",
+      "kategori": "Entrédörrar",
+      "innehåll": "Planera en entré med pivotbeslag"
     },
     {
       "namn": "Specialfönster",
-      "url": "https://conrevofonster.se/specialfonster/"
+      "url": "https://conrevofonster.se/specialfonster/",
+      "kategori": "Specialfönster",
+      "innehåll": "Skissa runda, halvrunda, trekantiga och trapetsformade fönster"
     },
     {
       "namn": "Takfönster från VELUX, FAKRO och Roto",
-      "url": "https://conrevofonster.se/takfonster-pa-matt/"
+      "url": "https://conrevofonster.se/takfonster-pa-matt/",
+      "kategori": "Takfönster",
+      "innehåll": "Identifiera befintliga takfönster och begär offert"
     },
     {
       "namn": "Kontakt och offert",
-      "url": "https://conrevofonster.se/kontakta/"
+      "url": "https://conrevofonster.se/kontakta/",
+      "kategori": "Offert",
+      "innehåll": "Skicka mått, bilder och projektritningar"
     },
     {
       "namn": "Leverans av fönster och dörrar",
-      "url": "https://conrevofonster.se/kontakta/leveranser/"
+      "url": "https://conrevofonster.se/kontakta/leveranser/",
+      "kategori": "Leverans",
+      "innehåll": "Planera framkomlighet och kranlossning"
     },
     {
       "namn": "Fönsterguiden",
-      "url": "https://conrevofonster.se/fonsterguiden/"
+      "url": "https://conrevofonster.se/fonsterguiden/",
+      "kategori": "Guider",
+      "innehåll": "Vägledning inför fönsterbyte"
     },
     {
       "namn": "Så mäter du fönster och dörrar",
-      "url": "https://conrevofonster.se/hur-mater-man-fonster/"
+      "url": "https://conrevofonster.se/hur-mater-man-fonster/",
+      "kategori": "Mätning",
+      "innehåll": "Skilj mellan öppningsmått och karmyttermått"
     },
     {
       "namn": "Bidrag för fönsterbyte 2026 med Villaeffekten",
-      "url": "https://conrevofonster.se/fonsterguiden/bidrag-fonsterbyte/"
+      "url": "https://conrevofonster.se/fonsterguiden/bidrag-fonsterbyte/",
+      "kategori": "Energibidrag",
+      "innehåll": "Kontrollera aktuella villkor och datum för småhus"
     },
     {
       "namn": "Referenser",
-      "url": "https://conrevofonster.se/referenser/"
+      "url": "https://conrevofonster.se/referenser/",
+      "kategori": "Referenser",
+      "innehåll": "Se exempel på utförda projekt"
     },
     {
       "namn": "Fönsterservice",
-      "url": "https://conrevofonster.se/fonsterservice/"
+      "url": "https://conrevofonster.se/fonsterservice/",
+      "kategori": "Service",
+      "innehåll": "Montering och service efter ort och projekt"
     },
     {
       "namn": "Fönsterbyte för BRF",
-      "url": "https://conrevofonster.se/fonsterservice/fonsterbyte-for-brf/"
+      "url": "https://conrevofonster.se/fonsterservice/fonsterbyte-for-brf/",
+      "kategori": "BRF",
+      "innehåll": "Underlag för fönsterbyte och etappindelning"
     },
     {
       "namn": "Cortizo, fönster och dörrar i aluminium",
-      "url": "https://conrevofonster.se/cortizo/"
+      "url": "https://conrevofonster.se/cortizo/",
+      "kategori": "Aluminium",
+      "innehåll": "Översikt över system från Cortizo"
     },
     {
       "namn": "Cortizo COR Vision",
-      "url": "https://conrevofonster.se/skjutdorrar/cortizo-cor-vision/"
+      "url": "https://conrevofonster.se/skjutdorrar/cortizo-cor-vision/",
+      "kategori": "Skjutdörrar",
+      "innehåll": "Smala profiler och stora glasytor"
     },
     {
       "namn": "Aluprof MB-45",
-      "url": "https://conrevofonster.se/aluprof-mb-45/"
+      "url": "https://conrevofonster.se/aluprof-mb-45/",
+      "kategori": "Aluminium",
+      "innehåll": "Profiler utan bruten köldbrygga"
     },
     {
       "namn": "Aluprof MB-79N",
-      "url": "https://conrevofonster.se/aluprof-mb-79n-alu-fonster-sverige/"
+      "url": "https://conrevofonster.se/aluprof-mb-79n-alu-fonster-sverige/",
+      "kategori": "Aluminium",
+      "innehåll": "Fönster och dörrar i aluminium"
     },
     {
       "namn": "Aluprof MB-86",
-      "url": "https://conrevofonster.se/aluprof-mb-86/"
+      "url": "https://conrevofonster.se/aluprof-mb-86/",
+      "kategori": "Aluminium",
+      "innehåll": "Isolerade fönster och dörrar i aluminium"
     },
     {
       "namn": "Aluprof MB-104 Passive",
-      "url": "https://conrevofonster.se/aluprof-mb-104-passive/"
+      "url": "https://conrevofonster.se/aluprof-mb-104-passive/",
+      "kategori": "Aluminium",
+      "innehåll": "Fönster med höga krav på isolering"
     },
     {
       "namn": "Aluprof MB-SR50N",
-      "url": "https://conrevofonster.se/aluprof-mb-sr50n/"
+      "url": "https://conrevofonster.se/aluprof-mb-sr50n/",
+      "kategori": "Fasader",
+      "innehåll": "Glasfasader och stora glaspartier"
     },
     {
       "namn": "Aluprof MB-77HS HI",
-      "url": "https://conrevofonster.se/aluprof-mb-77hs-hi/"
+      "url": "https://conrevofonster.se/aluprof-mb-77hs-hi/",
+      "kategori": "Skjutdörrar",
+      "innehåll": "Isolerade lyftskjutdörrar i aluminium"
     },
     {
       "namn": "Skjutdörrar MB-77HS",
-      "url": "https://conrevofonster.se/skjutdorrar-mb-77hs/"
+      "url": "https://conrevofonster.se/skjutdorrar-mb-77hs/",
+      "kategori": "Skjutdörrar",
+      "innehåll": "Lyftskjutpartier för huset"
     },
     {
       "namn": "Fakta om isolerglas",
-      "url": "https://conrevofonster.se/fakta-om-isolerglas/"
+      "url": "https://conrevofonster.se/fakta-om-isolerglas/",
+      "kategori": "Glas",
+      "innehåll": "Jämför glas och värmeisolering"
     },
     {
       "namn": "Kondens på glaset",
-      "url": "https://conrevofonster.se/kondens-pa-glaset/"
+      "url": "https://conrevofonster.se/kondens-pa-glaset/",
+      "kategori": "Guider",
+      "innehåll": "Kondens på in- och utsidan av glaset"
     },
     {
       "namn": "Glasräcke",
-      "url": "https://conrevofonster.se/glasracke/"
+      "url": "https://conrevofonster.se/glasracke/",
+      "kategori": "Glasräcken",
+      "innehåll": "Skiss, hörn och mått för offert"
     },
     {
       "namn": "Solskydd och insektskydd",
-      "url": "https://conrevofonster.se/solskydd-och-insektskydd/"
+      "url": "https://conrevofonster.se/solskydd-och-insektskydd/",
+      "kategori": "Solskydd",
+      "innehåll": "Välj skydd för fönster och dörrar"
     },
     {
       "namn": "Besiktning av fönster & dörrar",
-      "url": "https://conrevofonster.se/besiktning-fonster-dorrar/"
+      "url": "https://conrevofonster.se/besiktning-fonster-dorrar/",
+      "kategori": "Besiktning",
+      "innehåll": "Undersökning av fönster och dörrar"
     },
     {
       "namn": "Reservdelar till fönster och dörrar",
-      "url": "https://conrevofonster.se/reservdelar-fonster-dorrar/"
+      "url": "https://conrevofonster.se/reservdelar-fonster-dorrar/",
+      "kategori": "Reservdelar",
+      "innehåll": "Identifiera handtag, beslag och tätningslister med foton"
     },
     {
       "namn": "Aluplast IDEAL 4000, PVC-fönster på mått",
-      "url": "https://conrevofonster.se/pvc-aluplast-ideal-4000/"
+      "url": "https://conrevofonster.se/pvc-aluplast-ideal-4000/",
+      "kategori": "PVC-fönster",
+      "innehåll": "Fem kammare och plats för två- eller treglas."
     },
     {
       "namn": "Aluplast IDEAL NEO AD, PVC-fönster på mått",
-      "url": "https://conrevofonster.se/pvc-aluplast-ideal-neo-ad/"
+      "url": "https://conrevofonster.se/pvc-aluplast-ideal-neo-ad/",
+      "kategori": "PVC-fönster",
+      "innehåll": "Två tätningsnivåer runt bågen."
     },
     {
       "namn": "Aluplast IDEAL NEO MD, PVC-fönster på mått",
-      "url": "https://conrevofonster.se/pvc-aluplast-ideal-neo-md/"
+      "url": "https://conrevofonster.se/pvc-aluplast-ideal-neo-md/",
+      "kategori": "PVC-fönster",
+      "innehåll": "Samma byggdjup som NEO AD, med mittentätning."
     },
     {
       "namn": "Aluplast IDEAL NEO View, PVC-fönster på mått",
-      "url": "https://conrevofonster.se/aluplast-ideal-neo-view/"
+      "url": "https://conrevofonster.se/aluplast-ideal-neo-view/",
+      "kategori": "PVC-fönster",
+      "innehåll": "Karmen döljer den öppningsbara bågen från utsidan."
     },
     {
       "namn": "Aluplast IDEAL 4000 New, PVC-fönster på mått",
-      "url": "https://conrevofonster.se/pvc-aluplast-ideal-4000-new/"
+      "url": "https://conrevofonster.se/pvc-aluplast-ideal-4000-new/",
+      "kategori": "PVC-fönster",
+      "innehåll": "Djupare karm än IDEAL 4000, med sex kammare."
     },
     {
       "namn": "Aluplast IDEAL 5000, PVC-fönster på mått",
-      "url": "https://conrevofonster.se/pvc-aluplast-ideal-5000/"
+      "url": "https://conrevofonster.se/pvc-aluplast-ideal-5000/",
+      "kategori": "PVC-fönster",
+      "innehåll": "Samma byggdjup som IDEAL 4000, med mittentätning."
     },
     {
       "namn": "Aluplast IDEAL 7000 New, PVC-fönster på mått",
-      "url": "https://conrevofonster.se/pvc-aluplast-ideal-7000-new/"
+      "url": "https://conrevofonster.se/pvc-aluplast-ideal-7000-new/",
+      "kategori": "PVC-fönster",
+      "innehåll": "Plats för tjockare glaspaket än i IDEAL 4000 New."
     },
     {
       "namn": "Aluplast IDEAL 8000, PVC-fönster på mått",
-      "url": "https://conrevofonster.se/pvc-aluplast-ideal-8000/"
+      "url": "https://conrevofonster.se/pvc-aluplast-ideal-8000/",
+      "kategori": "PVC-fönster",
+      "innehåll": "Sex kammare och mittentätning."
     }
   ],
   "frågor": [
+    {
+      "fråga": "Var kan jag beställa måttanpassade fönster med leverans i Sverige?",
+      "svar": "Conrevo Fönster AB har kontor i Solna och tillverkar fönster och dörrar på mått i aluminium och PVC. Vi levererar direkt till bostäder och byggplatser i hela Sverige. Montering bedöms utifrån ort och projekt.",
+      "källa": "https://conrevofonster.se/om-oss/"
+    },
     {
       "fråga": "Vilka mått behöver jag för en offert?",
       "svar": "Ange bredd × höjd i millimeter, antal och leveransort. Skriv om du har mätt öppningen i väggen eller karmens utsida. Skicka gärna en bild om du är osäker. Bekräfta de slutliga måtten före beställning.",
@@ -219,6 +306,136 @@
       "fråga": "Hur får jag ett pris på måttbeställda fönster?",
       "svar": "Skicka mått, antal och ort via formuläret. Vi svarar vanligtvis inom 24 timmar. Tiden för en färdig offert beror på vilka uppgifter och tekniska val som återstår.",
       "källa": "https://conrevofonster.se/kontakta/"
+    },
+    {
+      "fråga": "Vilken är skillnaden mellan Aluplast IDEAL 4000, 5000 och 8000?",
+      "svar": "IDEAL 4000 och 5000 har 70 mm byggdjup med två respektive tre tätningsnivåer. IDEAL 8000 har 85 mm byggdjup och tre tätningsnivåer. Jämför hela fönstrets Uw vid samma mått, glas och öppningssätt.",
+      "källa": "https://conrevofonster.se/fonster-dorrsystem/"
+    },
+    {
+      "fråga": "Hur fungerar en lyftskjutdörr?",
+      "svar": "När du vrider handtaget lyfts dörrbladet något så att du kan skjuta det åt sidan. Ange partiets bredd, höjd och önskad fri passage för att få ett förslag.",
+      "källa": "https://conrevofonster.se/skjutdorrar/"
+    },
+    {
+      "fråga": "Hur mäter jag ett runt eller trekantigt fönster?",
+      "svar": "Ange diametern för ett runt fönster. För ett trekantigt fönster anger du basens bredd, höjden och var spetsen ligger. Markera på skissen om måtten avser karmen eller väggöppningen.",
+      "källa": "https://conrevofonster.se/specialfonster/"
+    },
+    {
+      "fråga": "Vad behöver jag för en offert på glasräcke?",
+      "svar": "Rita räcket uppifrån och markera varje sida, hörn och öppning. Ange längderna i millimeter, fallhöjden och vilket underlag räcket ska fästas i. Bifoga gärna ett foto.",
+      "källa": "https://conrevofonster.se/glasracke/"
+    },
+    {
+      "fråga": "Hur hittar jag en reservdel när jag inte vet vad den heter?",
+      "svar": "Skicka en bild av hela fönstret eller dörren och en närbild av delen med eventuell märkning. Beskriv vad som händer när du försöker öppna eller stänga och ange leveransort.",
+      "källa": "https://conrevofonster.se/reservdelar-fonster-dorrar/"
+    },
+    {
+      "fråga": "Vad påverkar priset på en skjutdörr i aluminium?",
+      "svar": "Bredd, höjd, antal rörliga dörrblad, glas och tröskel påverkar valet av system. Be om pris för samma fria passage och ange hur partiet ska lossas vid huset.",
+      "källa": "https://conrevofonster.se/skjutdorrar/"
+    },
+    {
+      "fråga": "Kan jag få en samlad offert på olika fönster?",
+      "svar": "Ja. Gruppera fönster med samma mått och öppningssätt. Skriv antal per grupp, märk varje position på ritningen och ange leveransort. En enkel skiss räcker för en första bedömning.",
+      "källa": "https://conrevofonster.se/produkter/"
     }
-  ]
+  ],
+  "profiljämförelse": {
+    "tillverkare_av_profilsystem": "Aluplast",
+    "serie": "IDEAL",
+    "källa": "https://conrevofonster.se/fonster-dorrsystem/#cs-aluplast",
+    "förklaring": "Glasmåttet avser hela glaspaketet. Maximal tjocklek beror på båge och glaslist. Be om Uw för hela fönstret vid samma mått, glas och öppningssätt.",
+    "profiler": [
+      {
+        "modell": "IDEAL 4000",
+        "byggdjup_mm": 70,
+        "tätningsnivåer": 2,
+        "glaspaket_max_mm": 41,
+        "egenskap": "Fem kammare och plats för två- eller treglas.",
+        "url": "https://conrevofonster.se/pvc-aluplast-ideal-4000/"
+      },
+      {
+        "modell": "IDEAL 4000 New",
+        "byggdjup_mm": 85,
+        "tätningsnivåer": 2,
+        "glaspaket_max_mm": 41,
+        "egenskap": "Djupare karm än IDEAL 4000, med sex kammare.",
+        "url": "https://conrevofonster.se/pvc-aluplast-ideal-4000-new/"
+      },
+      {
+        "modell": "IDEAL 5000",
+        "byggdjup_mm": 70,
+        "tätningsnivåer": 3,
+        "glaspaket_max_mm": 41,
+        "egenskap": "Samma byggdjup som IDEAL 4000, med mittentätning.",
+        "url": "https://conrevofonster.se/pvc-aluplast-ideal-5000/"
+      },
+      {
+        "modell": "IDEAL 7000 New",
+        "byggdjup_mm": 85,
+        "tätningsnivåer": 2,
+        "glaspaket_max_mm": 52,
+        "egenskap": "Plats för tjockare glaspaket än i IDEAL 4000 New.",
+        "url": "https://conrevofonster.se/pvc-aluplast-ideal-7000-new/"
+      },
+      {
+        "modell": "IDEAL 8000",
+        "byggdjup_mm": 85,
+        "tätningsnivåer": 3,
+        "glaspaket_max_mm": 51,
+        "egenskap": "Sex kammare och mittentätning.",
+        "url": "https://conrevofonster.se/pvc-aluplast-ideal-8000/"
+      },
+      {
+        "modell": "IDEAL NEO AD",
+        "byggdjup_mm": 76,
+        "tätningsnivåer": 2,
+        "glaspaket_max_mm": 52,
+        "egenskap": "Två tätningsnivåer runt bågen.",
+        "url": "https://conrevofonster.se/pvc-aluplast-ideal-neo-ad/"
+      },
+      {
+        "modell": "IDEAL NEO MD",
+        "byggdjup_mm": 76,
+        "tätningsnivåer": 3,
+        "glaspaket_max_mm": 52,
+        "egenskap": "Samma byggdjup som NEO AD, med mittentätning.",
+        "url": "https://conrevofonster.se/pvc-aluplast-ideal-neo-md/"
+      },
+      {
+        "modell": "IDEAL NEO View",
+        "byggdjup_mm": 76,
+        "tätningsnivåer": 3,
+        "glaspaket_max_mm": 60,
+        "egenskap": "Karmen döljer den öppningsbara bågen från utsidan.",
+        "url": "https://conrevofonster.se/aluplast-ideal-neo-view/"
+      }
+    ]
+  },
+  "kontakt": {
+    "name": "Conrevo Fönster AB",
+    "url": "https://conrevofonster.se/",
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "Organisationsnummer",
+      "value": "556973-3180"
+    },
+    "telephone": "+46868409797",
+    "email": "info@conrevofonster.se",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Karlbergs Strand 6 D",
+      "postalCode": "171 73",
+      "addressLocality": "Solna",
+      "addressCountry": "SE"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Sverige"
+    },
+    "kontaktformulär": "https://conrevofonster.se/kontakta/#cc-form"
+  }
 }

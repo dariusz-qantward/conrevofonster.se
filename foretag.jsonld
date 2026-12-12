@@ -1,0 +1,28 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Organization",
+    "LocalBusiness"
+  ],
+  "@id": "https://conrevofonster.se/#organization",
+  "name": "Conrevo Fönster AB",
+  "url": "https://conrevofonster.se/",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "Organisationsnummer",
+    "value": "556973-3180"
+  },
+  "telephone": "+46868409797",
+  "email": "info@conrevofonster.se",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Karlbergs Strand 6 D",
+    "postalCode": "171 73",
+    "addressLocality": "Solna",
+    "addressCountry": "SE"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "Sverige"
+  }
+}

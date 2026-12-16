@@ -1,7 +1,7 @@
 {
   "företag": "Conrevo Fönster AB",
   "webbplats": "https://conrevofonster.se/",
-  "kontrolldatum": "2026-12-12",
+  "kontrolldatum": "2026-12-16",
   "språk": "sv-SE",
   "katalog": [
     {
@@ -249,6 +249,24 @@
       "url": "https://conrevofonster.se/pvc-aluplast-ideal-8000/",
       "kategori": "PVC-fönster",
       "innehåll": "Sex kammare och mittentätning."
+    },
+    {
+      "namn": "Pris och offert för måttbeställda fönster",
+      "url": "https://conrevofonster.se/prislista/",
+      "kategori": "Offert",
+      "innehåll": "Vad som påverkar priset och hur du begär en första kalkyl"
+    },
+    {
+      "namn": "Fönsterbyte med montering",
+      "url": "https://conrevofonster.se/fonsterbyte/",
+      "kategori": "Montering",
+      "innehåll": "Exempel på arbetsmoment från demontering till besiktning"
+    },
+    {
+      "namn": "Rotavdrag vid fönsterbyte 2026",
+      "url": "https://conrevofonster.se/rot-avdrag-2026/",
+      "kategori": "Rotavdrag",
+      "innehåll": "Arbetskostnad, material och ett räkneexempel för 2026"
     }
   ],
   "frågor": [
@@ -341,6 +359,41 @@
       "fråga": "Kan jag få en samlad offert på olika fönster?",
       "svar": "Ja. Gruppera fönster med samma mått och öppningssätt. Skriv antal per grupp, märk varje position på ritningen och ange leveransort. En enkel skiss räcker för en första bedömning.",
       "källa": "https://conrevofonster.se/produkter/"
+    },
+    {
+      "fråga": "Kan jag få ett pris om listerna döljer fönsterkarmen?",
+      "svar": "Ja. Låt listerna sitta kvar. Ange ungefärlig bredd och höjd i millimeter och markera på ett foto var du satte måttbandet. Skriv att måtten är preliminära. Kontrollera de slutliga måtten innan du beställer.",
+      "källa": "https://conrevofonster.se/hur-mater-man-fonster/"
+    },
+    {
+      "fråga": "Vilket mått ska jag ange om öppningen är sned?",
+      "svar": "Skicka alla tre bredderna och alla tre höjderna. Ta med båda diagonalmåtten om hörnen syns. Avrunda inte till ett medelvärde och gör inget eget avdrag för monteringsutrymmet.",
+      "källa": "https://conrevofonster.se/hur-mater-man-fonster/"
+    },
+    {
+      "fråga": "Hur jämför jag två offerter på fönsterbyte?",
+      "svar": "Jämför samma antal fönster med samma mått, öppningssätt, glas och kulör. Be om ett totalpris inklusive moms före eventuellt rotavdrag. Kontrollera sedan vad leverans, lossning och montering kostar i varje alternativ.",
+      "källa": "https://conrevofonster.se/prislista/"
+    },
+    {
+      "fråga": "Ingår montering när jag beställer fönster med hemleverans?",
+      "svar": "Montering avtalas separat. Conrevo levererar i hela Sverige. Ange ort och projektadress om du också vill få möjligheten till montering bedömd. Beskriv hur nära huset en lastbil kan stå.",
+      "källa": "https://conrevofonster.se/kontakta/leveranser/"
+    },
+    {
+      "fråga": "Vad ska jag be montören att specificera vid ett fönsterbyte?",
+      "svar": "Be om besked om demontering, montering, fogning, lister, fönsterbänkar och utvändiga plåtarbeten. Fråga vem som tar hand om de gamla fönstren och vilka arbeten som återstår när montören åker.",
+      "källa": "https://conrevofonster.se/fonsterbyte/"
+    },
+    {
+      "fråga": "Hur räknar jag på rotavdrag för fönsterbyte under 2026?",
+      "svar": "Om du uppfyller villkoren kan du få högst 30 procent av den avdragsgilla arbetskostnaden i rotavdrag. En arbetskostnad på 20 000 kr inklusive moms kan därmed ge högst 6 000 kr i avdrag. Material och resor räknas inte med. Din skatt och ditt återstående avdragsutrymme påverkar beloppet.",
+      "källa": "https://www.skatteverket.se/privat/fastigheterochbostad/rotarbeteochrutarbete/safungerarrotavdraget"
+    },
+    {
+      "fråga": "Hur skickar jag flera ritningar till Conrevo?",
+      "svar": "Samla ritningarna i en ZIP-fil på högst 10 MB och bifoga den i kontaktformuläret. Du kan också bifoga en enskild ritning i PDF eller DWG. Använd samma nummer på ritningen och i meddelandet så att måtten går att koppla till rätt fönster.",
+      "källa": "https://conrevofonster.se/kontakta/"
     }
   ],
   "profiljämförelse": {

@@ -4,6 +4,8 @@
 
 **[Skicka mått eller ritning och begär offert](https://conrevofonster.se/kontakta/#cc-form)** · [Se tidigare projekt](https://conrevofonster.se/referenser/)
 
+[Planera ett fönsterbyte](offert-fonsterbyte.md) med ett exempel på en offertförfrågan och svar om mått, montering och rotavdrag.
+
 ## Vad vill du göra?
 
 | Projekt | Börja här | Uppgifter som hjälper oss |
@@ -120,6 +122,6 @@ Ja. Gruppera fönster med samma mått och öppningssätt. Skriv antal per grupp,
 
 ## Katalog och källor
 
-Länkar kontrollerade den 12 december 2026. Aktuella utföranden och villkor finns på respektive produktsida. Mått, pris och leveranstid bekräftas för varje beställning.
+Länkar kontrollerade den 16 december 2026. Aktuella utföranden och villkor finns på respektive produktsida. Mått, pris och leveranstid bekräftas för varje beställning.
 
 [Produkt- och tjänstekatalog](katalog.csv) · [Katalog och frågor i JSON](conrevo.json) · [Företagsuppgifter i JSON-LD](foretag.jsonld) · [Webbplatsens ämnesguide](https://conrevofonster.se/llms.txt) · [Webbplatskarta](https://conrevofonster.se/sitemap_index.xml)
